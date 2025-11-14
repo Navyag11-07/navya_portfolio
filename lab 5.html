@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>List Showcase</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(135deg, #fdfcfb, #e2d1c3);
+      color: #333;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 50px auto;
+      background: #ffffffcc;
+      padding: 40px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+      color: #4b2e83;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+
+    ul, ol, dl {
+      margin-left: 30px;
+      margin-top: 10px;
+    }
+
+    ul.grocery {
+      list-style-image: url('https://cdn-icons-png.flaticon.com/128/1046/1046784.png');
+    }
+
+    ol.recipe {
+      list-style-type: upper-roman;
+    }
+
+    ul.languages {
+      list-style-type: square;
+    }
+
+    ul.languages ul {
+      list-style-type: circle;
+    }
+
+    dl dt {
+      font-weight: 600;
+      color: #2a4d69;
+      margin-top: 10px;
+    }
+
+    dl dd {
+      margin-left: 20px;
+      font-style: italic;
+      color: #555;
+    }
+
+    li:hover {
+      background-color: #f0f8ff;
+      transition: background 0.3s ease;
+      cursor: default;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>🛒 Grocery Shopping List</h2>
+    <ul class="grocery">
+      <li>Milk</li>
+      <li>Bread</li>
+      <li>Eggs</li>
+      <li>Apples</li>
+      <li>Rice</li>
+      <li>Tomatoes</li>
+    </ul>
+
+    <h2>☕ Recipe for Making Tea</h2>
+    <ol class="recipe">
+      <li>Boil water in a pan.</li>
+      <li>Add tea leaves and let it simmer.</li>
+      <li>Add sugar and milk as desired.</li>
+      <li>Let it boil for 2–3 minutes.</li>
+      <li>Strain the tea into cups.</li>
+      <li>Serve hot.</li>
+    </ol>
+
+    <h2>💻 Categorized Computer Languages</h2>
+    <ul class="languages">
+      <li>Low-Level Languages
+        <ul>
+          <li>Assembly</li>
+          <li>Machine Code</li>
+        </ul>
+      </li>
+      <li>High-Level Languages
+        <ul>
+          <li>Procedural
+            <ul>
+              <li>C</li>
+              <li>Pascal</li>
+            </ul>
+          </li>
+          <li>Object-Oriented
+            <ul>
+              <li>Java</li>
+              <li>Python</li>
+            </ul>
+          </li>
+          <li>Functional
+            <ul>
+              <li>Haskell</li>
+              <li>Lisp</li>
+            </ul>
+          </li>
+        </ul>
+      </li>
+    </ul>
+
+    <h2>🌐 Web Terminology</h2>
+    <dl>
+      <dt>HTML</dt>
+      <dd>HyperText Markup Language used to structure web content.</dd>
+
+      <dt>CSS</dt>
+      <dd>Cascading Style Sheets used to style and layout web pages.</dd>
+
+      <dt>JavaScript</dt>
+      <dd>A scripting language used to create dynamic and interactive web experiences.</dd>
+    </dl>
+  </div>
+</body>
+</html>

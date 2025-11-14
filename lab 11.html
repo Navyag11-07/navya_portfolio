@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Lab 11 – CSS Positioning & Float</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    /* Fixed Navigation Bar */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: #333;
+      color: #fff;
+      padding: 1em;
+      text-align: center;
+      z-index: 1000;
+    }
+
+    /* Sticky Header */
+    header {
+      position: sticky;
+      top: 60px;
+      background-color: #ffcc00;
+      padding: 1em;
+      border-bottom: 2px solid #333;
+    }
+
+    /* Main Content */
+    main {
+      margin-top: 120px;
+      padding: 2em;
+    }
+
+    .position-demo {
+      display: grid;
+      gap: 1em;
+      margin-bottom: 2em;
+    }
+
+    .box {
+      padding: 1em;
+      border: 2px solid #444;
+      background-color: #f0f0f0;
+    }
+
+    .static {
+      position: static;
+    }
+
+    .relative {
+      position: relative;
+      top: 10px;
+      left: 10px;
+    }
+
+    .absolute-container {
+      position: relative;
+      height: 150px;
+      background-color: #eee;
+      border: 2px dashed #999;
+    }
+
+    .absolute {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      background-color: #d0eaff;
+    }
+
+    .fixed {
+      position: fixed;
+      bottom: 80px;
+      right: 20px;
+      background-color: #ffdcdc;
+      border: 2px solid #c00;
+      padding: 0.5em;
+    }
+
+    /* Float Section */
+    .float-section {
+      overflow: hidden;
+      margin-bottom: 2em;
+    }
+
+    .float-box {
+      float: left;
+      width: 30%;
+      margin: 1%;
+      padding: 1em;
+      background-color: #dfffdc;
+      border: 2px solid #090;
+      box-sizing: border-box;
+    }
+
+    /* Footer */
+    footer {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      padding: 1em;
+    }
+  </style>
+</head>
+<body>
+  <nav>Fixed Navigation Bar</nav>
+
+  <header>Sticky Header Section</header>
+
+  <main>
+    <h2>CSS Positioning Types</h2>
+    <div class="position-demo">
+      <div class="box static">Static Position</div>
+      <div class="box relative">Relative Position</div>
+      <div class="absolute-container">
+        <div class="box absolute">Absolute Position (inside relative container)</div>
+      </div>
+      <div class="fixed">Fixed Box (bottom right)</div>
+    </div>
+
+    <h2>Float Layout</h2>
+    <div class="float-section">
+      <div class="float-box">Box 1</div>
+      <div class="float-box">Box 2</div>
+      <div class="float-box">Box 3</div>
+    </div>
+  </main>
+
+  <footer>Fixed Footer</footer>
+</body>
+</html>

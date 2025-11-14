@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Profile Card</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fcb9e2a6;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background-color: #91e9fdbc;
+      width: 300px;
+      padding: 20px;
+      border: 1px solid #ccc;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .card img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .card h2 {
+      margin: 10px 0 5px;
+      color: #333;
+    }
+
+    .card p {
+      font-size: 0.9em;
+      color: #666;
+      margin-bottom: 15px;
+    }
+
+    .card ul {
+      list-style: none;
+      padding: 0;
+      margin-bottom: 15px;
+      text-align: left;
+    }
+
+    .card ul li {
+      margin: 5px 0;
+      color: #444;
+    }
+
+    .card button {
+      padding: 10px 20px;
+      border: 2px solid #0077cc;
+      background-color: #0077cc;
+      color: #fff;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .card button:hover {
+      background-color: #005fa3;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="bck.jpg" alt="Profile Picture" />
+    <h2>Navya</h2>
+    <p>CSE student passionate about coding and design.</p>
+    <ul>
+      <li><strong>Location:</strong> Delhi, India</li>
+      <li><strong>Profession:</strong> Student & Web Designer</li>
+    </ul>
+    <button>View Profile</button>
+  </div>
+</body>
+</html>

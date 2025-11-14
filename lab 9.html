@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>User Information Form</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #b82f84, #b93fd8);
+      color: #fff;
+      margin: 0;
+      padding: 2em;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 1em;
+    }
+
+    form {
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 2em;
+      border-radius: 10px;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    fieldset {
+      border: none;
+      margin-bottom: 1.5em;
+    }
+
+    legend {
+      font-weight: bold;
+      margin-bottom: 0.5em;
+      color: #ffcc00;
+    }
+
+    label {
+      display: block;
+      margin: 0.5em 0 0.2em;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 0.5em;
+      border-radius: 5px;
+      border: none;
+    }
+
+    .inline-group {
+      display: flex;
+      gap: 1em;
+      margin-top: 0.5em;
+    }
+
+    button {
+      padding: 0.7em 1.5em;
+      border: none;
+      border-radius: 5px;
+      margin-right: 1em;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .submit-btn {
+      background-color: #ffcc00;
+      color: #000;
+    }
+
+    .reset-btn {
+      background-color: #ccc;
+      color: #000;
+    }
+  </style>
+</head>
+<body>
+  <h1>User Information Form</h1>
+  <form>
+    <fieldset>
+      <legend>Basic Details</legend>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="phone">Phone Number:</label>
+      <input type="tel" id="phone" name="phone" required />
+
+      <label for="address">Address:</label>
+      <textarea id="address" name="address" rows="3"></textarea>
+    </fieldset>
+
+    <fieldset>
+      <legend>Account Setup</legend>
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" required />
+
+      <label>Gender:</label>
+      <div class="inline-group">
+        <label><input type="radio" name="gender" value="male" /> Male</label>
+        <label><input type="radio" name="gender" value="female" /> Female</label>
+        <label><input type="radio" name="gender" value="other" /> Other</label>
+      </div>
+
+      <label>Interests:</label>
+      <div class="inline-group">
+        <label><input type="checkbox" name="interest" value="coding" /> Coding</label>
+        <label><input type="checkbox" name="interest" value="design" /> Design</label>
+        <label><input type="checkbox" name="interest" value="math" /> Math</label>
+      </div>
+
+      <label for="country">Country:</label>
+      <select id="country" name="country">
+        <option value="">Select</option>
+        <option value="india">India</option>
+        <option value="usa">USA</option>
+        <option value="uk">UK</option>
+      </select>
+    </fieldset>
+
+    <button type="submit" class="submit-btn">Submit</button>
+    <button type="reset" class="reset-btn">Reset</button>
+  </form>
+</body>
+</html>

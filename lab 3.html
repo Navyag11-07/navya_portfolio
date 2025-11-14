@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="A demo webpage showcasing HTML elements, meta tags, and image styling techniques.">
+  <meta name="keywords" content="HTML, meta tags, image styling, picture element, lazy loading">
+  <meta name="author" content="Navya">
+  <title>Lab 3: HTML Elements & Image Styling</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(to right, #f0f4f8, #d9e2ec);
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background-color: #948ffd;
+      color: #000000;
+      padding: 20px;
+      text-align: center;
+}
+    section {
+      padding: 30px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #2c5282;
+      border-bottom: 2px solid #cbd5e0;
+      padding-bottom: 5px;
+    }
+    .background-section {
+      background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 40px;
+      text-align: center;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+    figure {
+      text-align: center;
+    }
+    figcaption {
+      font-style: italic;
+      color: #555;
+    }
+    img {
+      margin: 10px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Lab 3: HTML & Image Styling</h1>
+    <p>Created by Navya</p>
+  </header>
+
+  <section>
+    <p>Special characters: &copy;, &lt;, &gt;, &amp;</p>
+
+    <h2>Styled Images</h2>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/512px-React-icon.svg.png" alt="React Logo" style="width:150px; height:150px; border:2px solid black;" loading="lazy">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Csharp_Logo.png/320px-Csharp_Logo.png" alt="C# Logo" style="width:100px; height:100px;" loading="eager">
+
+    <h2>Image as a Link</h2>
+    <a href="https://www.w3schools.com" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/61/HTML5_logo_and_wordmark.svg" alt="HTML5 Logo" style="width:120px; border:1px solid blue;">
+    </a>
+
+    <h2>Background Image Section</h2>
+    <div class="background-section">
+      <h3>Text Over Background</h3>
+      <p>This section uses an image as its background.</p>
+    </div>
+
+    <h2>Responsive Image with &lt;picture&gt;</h2>
+    <picture>
+      <source media="(min-width: 800px)" srcset="https://images.unsplash.com/photo-1581090700227-1e7e8f1e1f5b?auto=format&fit=crop&w=800&q=80">
+      <source media="(min-width: 400px)" srcset="https://images.unsplash.com/photo-1581090700227-1e7e8f1e1f5b?auto=format&fit=crop&w=400&q=80">
+      <img src="https://images.unsplash.com/photo-1581090700227-1e7e8f1e1f5b?auto=format&fit=crop&w=300&q=80" alt="Responsive Web Design" style="width:100%; max-width:600px;">
+    </picture>
+
+    <h2>Figure with Caption</h2>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/JavaScript-logo.png/320px-JavaScript-logo.png" alt="JavaScript Logo" style="width:200px;">
+      <figcaption>This is a caption describing the JavaScript logo above.</figcaption>
+    </figure>
+  </section>
+
+</body>
+</html>
